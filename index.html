@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BST Innovation Lab — Bosscoder School of Technology</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-    <header class="hero" id="top">
+  <!-- 1. Hero Section -->
+  <header class="hero" id="top">
     <nav class="site-nav">
       <a href="#top" class="brand">
-        <img src="images/image.png" alt="Bosscoder School of Technology Innovation Lab" />
+        <img src="images/image.png" alt="bst_logo" />
       </a>
 
       <ul class="nav-pill">
@@ -34,12 +36,12 @@
       <section class="hero-text">
         <h1 class="hero-title">
           WHERE IDEAS<br />
-          <span class="bold">BECOME</span><br>
-          <span class="bold">PRODUCTS</span><br>
+          <span class="bold">BECOME</span><br />
+          <span class="bold">PRODUCTS</span><br />
           AT BST
         </h1>
         <p class="hero-subtitle">
-          The BST Innovation Lab is where students build,<br class="desktop-br" />
+          The BST Innovation Lab is where students build,<br>
           break and ship.
         </p>
         <p class="hero-actions">
@@ -52,12 +54,12 @@
         </a>
       </section>
 
-      <img src="images/3dcube.png" alt="3D geometric cubes" class="hero-cubes" />
+      <img src="images/3dcube.png" alt="3D-cubes" class="hero-cubes">
     </div>
   </header>
 
+  <!-- Main Content -->
   <main class="content">
-    <!-- WHAT HAPPENS IN CLUB SECTION -->
     <section id="lab">
       <h2 class="section-title reveal">What happens in the lab.</h2>
 
@@ -85,8 +87,8 @@
       </div>
     </section>
 
-    <!-- STATISTICS SECTION -->
-     <section id="stats" class="stats-band reveal">
+    <!-- Stats SECTION -->
+    <section id="stats" class="stats-band reveal">
       <img src="images/after happens.png" alt="five-cube-img" class="stats-bg">
       <div class="stats-bar">
         <article class="stat-item">
@@ -103,6 +105,171 @@
         </article>
       </div>
     </section>
+
+    <!-- Featured SECTION -->
+    <section id="projects">
+      <h2 class="section-title reveal">Featured builds.</h2>
+
+      <div class="card-grid">
+        <article class="build-card reveal">
+          <img src="images/smart-attendence.png" alt="attendance-bot" />
+          <h3>Smart attendance bot</h3>
+          <p class="build-tag">Robotics club</p>
+          <p class="build-desc">A line-follower that became a classroom check-in robot.</p>
+        </article>
+
+        <article class="build-card reveal">
+          <img src="images/rag-study.png" alt="rag-assistant" />
+          <h3>RAG study assistant</h3>
+          <p class="build-tag">RAG-A-THON</p>
+          <p class="build-desc">Ask questions over course notes and get cited answers.</p>
+        </article>
+
+        <article class="build-card reveal">
+          <img src="images/cli.png" alt="CLI" />
+          <h3>Open-source CLI tool</h3>
+          <p class="build-tag">Open Source club</p>
+          <p class="build-desc">A small developer tool with its first merged pull requests.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How to Join  SECTION-->
+    <section id="join">
+      <h2 class="section-title reveal">How to join</h2>
+
+      <div class="card-grid">
+        <article class="step-card reveal">
+          <span class="step-badge">1</span>
+          <h3>Pick a club</h3>
+          <p>Choose Hackathon, ICPC, Open Source or Robotics and fill the interest form.</p>
+        </article>
+
+        <article class="step-card reveal">
+          <span class="step-badge">2</span>
+          <h3>Join a session</h3>
+          <p>Meet the club lead, find a team of up to three and choose a first project.</p>
+        </article>
+
+        <article class="step-card reveal">
+          <span class="step-badge">3</span>
+          <h3>Ship and demo</h3>
+          <p>Build in public, get mentor feedback and demo at the next event.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--  Cta section-->
+    <section class="cta reveal">
+      <div class="cta-left">
+        <h2>Bring your idea to<br>the lab.</h2>
+        <p class="cta-para">Open to every BST student. <br> Pick a club and start building.</p>
+        <p class="cta-actions">
+          <a href="#join" class="btn btn-primary">Join the lab</a>
+          <a href="#clubs" class="btn btn-outline-light">Meet the clubs</a>
+        </p>
+      </div>
+      <img src="images/3dcube.png" alt="3D-cube" class="cta-img">
+    </section>
+
+    <!-- Clubs section -->
+    <section id="clubs">
+      <h2 class="section-title reveal">Clubs at a glance</h2>
+
+      <table class="clubs-table reveal">
+        <thead>
+          <tr>
+            <th>Club</th>
+            <th>What you do</th>
+            <th>What you ship</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hackathon</td>
+            <td>Build a working prototype with a team and demo it live.</td>
+            <td>Prototypes and demos</td>
+          </tr>
+          <tr>
+            <td>ICPC</td>
+            <td>Train for contests with weekly problem-solving rounds.</td>
+            <td>Contest rankings</td>
+          </tr>
+          <tr>
+            <td>Open Source</td>
+            <td>Read real codebases and send your first pull requests.</td>
+            <td>Merged contributions</td>
+          </tr>
+          <tr>
+            <td>Robotics</td>
+            <td>Wire sensors and motors into machines that move.</td>
+            <td>Working robots</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!--accordion -->
+    <section id="faq">
+      <h2 class="section-title reveal">Common questions</h2>
+
+      <article class="faq-item is-open reveal">
+        <button class="faq-trigger" type="button">
+          <span>How do I join the lab?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-panel">
+          <p class="faq-answer">
+            Pick a club, fill the interest form and show up to the next session. New members are welcome every month.
+          </p>
+        </div>
+      </article>
+
+      <article class="faq-item reveal">
+        <button class="faq-trigger" type="button">
+          <span>Do I need prior experience?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-panel">
+          <p class="faq-answer">
+            No prior experience is required. Each club hosts beginner-friendly onboarding sessions so you can learn
+            alongside mentors and build your first project right away.
+          </p>
+        </div>
+      </article>
+
+      <article class="faq-item reveal">
+        <button class="faq-trigger" type="button">
+          <span>Can I propose my own project?</span>
+          <span class="faq-icon"></span>
+        </button>
+        <div class="faq-panel">
+          <p class="faq-answer">
+            Yes. Share your idea at any club session, form a team of up to three students, get feedback from mentors,
+            and demo what you build at the next lab event.
+          </p>
+        </div>
+      </article>
+    </section>
   </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <a href="#top" class="footer-brand">
+      <img src="images/footer bst.png" alt="bst-logo">
+    </a>
+
+    <nav class="footer-links">
+      <a href="#clubs">Clubs</a>
+      <a href="#projects">Projects</a>
+      <a href="#join">Join</a>
+      <a href="#faq">Contact</a>
+    </nav>
+
+    <p class="footer-meta">Bosscoder School of Technology, S-VYASA</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
