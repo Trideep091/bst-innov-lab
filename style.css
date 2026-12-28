@@ -44,7 +44,7 @@ button {
 
 
 
-/* Shared Typography & Buttons */
+/* general designs */
 .section-title {
   font-weight: 300;
   line-height: 1.1;
@@ -60,7 +60,6 @@ button {
   border-radius: 999px;
   font-size: 14.5px;
   font-weight: 500;
-  /* white-space: nowrap; */
   transition: transform 0.25s ease, background-color 0.25s ease;
 }
 .btn:hover {
@@ -93,7 +92,7 @@ button {
 
 
 
-/* 1. Hero Section */
+/* 1. hero sec */
 .hero {
   position: relative;
   border-radius: 48px;
@@ -282,7 +281,7 @@ button {
   gap: 108px;
 }
 
-/* What happens in the lab section */
+/* (What happens in the lab) section */
 
 .bento {
   display: grid;
@@ -369,7 +368,7 @@ button {
   box-shadow: 0 22px 44px rgba(19, 113, 255, 0.28);
 }
 
-/* Stats section */
+/* Statistics section */
 
 .stats-band {
   position: relative;
@@ -416,7 +415,7 @@ button {
   color: #4A5578;
 }
 
-/* featured cards */
+/* featured cards sec */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -505,7 +504,7 @@ button {
   color: #4A5578;
 }
 
-/* CTA */
+/* CTA section */
 .cta {
   border-radius: 36px;
   overflow: hidden;
@@ -910,7 +909,6 @@ button {
   .hero-cubes {
     position: relative;
     right: auto;
-    /* width: calc(100% + 44px); */
     max-width: none;
     height: 300px;
     margin: 0 -22px;

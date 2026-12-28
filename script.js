@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initStatsCounter();
 });
 
-/* Hamburger Navigation Menu (Tablet & Mobile) */
+/* Hamburger system */
 function initMobileNav() {
   const hamburger = document.querySelector('.hamburger');
   const mobileMenu = document.getElementById('mobile-menu');
@@ -46,7 +46,7 @@ function initMobileNav() {
   });
 }
 
-/* Common Questions Accordion */
+/* Accordion system*/
 function initFaqAccordion() {
   const items = document.querySelectorAll('.faq-item');
   if (!items.length) return;
@@ -69,7 +69,7 @@ function initFaqAccordion() {
   });
 }
 
-/* Scroll Reveal Animations */
+/* reveal anim */
 function initScrollReveals() {
   const revealEls = document.querySelectorAll('.reveal');
   if (!revealEls.length) return;
